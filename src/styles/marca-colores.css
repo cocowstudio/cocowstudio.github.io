@@ -1,0 +1,8 @@
+/* COCOW — tokens de color de marca. Fuente: marca-cocow/ */
+:root {
+  --cocow-naranja: #FF7A1A; /* principal: naranja mandarina */
+  --cocow-morado:  #5B2A86; /* secundario: morado uva */
+  --cocow-amarillo:#FFC93C; /* acento: amarillo maíz */
+  --cocow-crema:   #FFF6E9; /* fondos */
+  --cocow-carbon:  #1F1B24; /* texto */
+}

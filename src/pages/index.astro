@@ -1,0 +1,58 @@
+---
+import contenido from "../data/contenido.json";
+import type { Contenido } from "../lib/tipos";
+import { render, temaCSS } from "../lib/render";
+import "../styles/marca-colores.css";
+import "../styles/fuentes.css";
+import "../styles/landing.css";
+
+const c = contenido as unknown as Contenido;
+const titulo = `${c.marca.nombreCompleto} · Del post al pedido`;
+const descripcion = c.marca.descripcion;
+// Mientras el sitio sea privado (sin datos de contacto reales), no se indexa.
+const privado = !c.contacto.whatsapp && !c.contacto.instagram && !c.contacto.correo;
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    {privado && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="theme-color" content="#FFF6E9" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:image" content={new URL("/og-cocow.png", Astro.site).href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="COCOW – Agencia creativa" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={new URL("/og-cocow.png", Astro.site).href} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <style id="tema" set:html={temaCSS(c)}></style>
+    <script is:inline>
+      // Si hay contenido publicado en este navegador o es la vista previa del panel,
+      // se oculta un instante el HTML compilado para no mostrar dos versiones.
+      try {
+        if (localStorage.getItem("cocow:publicado") || location.search.indexOf("preview") > -1) {
+          document.documentElement.classList.add("ov");
+          setTimeout(function () { document.documentElement.classList.remove("ov"); }, 2500);
+        }
+      } catch (e) {}
+    </script>
+    <style is:inline>.ov #app{visibility:hidden}</style>
+  </head>
+  <body>
+    <div id="app" set:html={render(c)}></div>
+    <script>
+      import "../scripts/landing.ts";
+    </script>
+  </body>
+</html>

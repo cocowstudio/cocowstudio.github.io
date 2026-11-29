@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "marca": {
+    "nombre": "COCOW",
+    "nombreCompleto": "COCOW Creative Studio",
+    "logoImagen": "/marca/imagotipo-horizontal-color.svg",
+    "descripcion": "Estudio creativo en Tuxtepec, Oaxaca. Diseño, páginas web y estrategia para que tu negocio pase del post al pedido.",
+    "ubicacion": "Tuxtepec, Oaxaca"
+  },
+  "tema": {
+    "acento": "#FF7A1A",
+    "acento2": "#5B2A86",
+    "fondo": "#FFF6E9",
+    "texto": "#1F1B24"
+  },
+  "contacto": {
+    "whatsapp": "287 881 5865",
+    "mensajeWhatsapp": "Hola COCOW, quiero platicar sobre un proyecto para mi negocio.",
+    "instagram": "cocow_estudio",
+    "correo": "",
+    "textoBotonHeader": "Hablemos"
+  },
+  "nav": [
+    {
+      "texto": "Servicios",
+      "destino": "#servicios"
+    },
+    {
+      "texto": "Trabajo",
+      "destino": "#trabajo"
+    },
+    {
+      "texto": "Del post al pedido",
+      "destino": "#recorrido"
+    },
+    {
+      "texto": "Contacto",
+      "destino": "#contacto"
+    }
+  ],
+  "secciones": {
+    "hero": {
+      "activa": true,
+      "titulo": "Tu negocio merece más que una *publicación.*",
+      "subtitulo": "Diseño, páginas web y publicidad que llevan a tus clientes del post al pedido.",
+      "dato": "Estudio creativo en Tuxtepec, Oaxaca",
+      "ctaPrincipal": "Hablemos de tu proyecto",
+      "ctaSecundario": "Ver trabajos",
+      "etiquetasSuperiores": [
+        "Diseño web",
+        "Publicidad",
+        "Diagnóstico comercial"
+      ],
+      "pildoras": [
+        "Landing pages",
+        "Catálogos digitales",
+        "Flyers",
+        "Publicidad",
+        "Diagnóstico comercial",
+        "Estrategia digital"
+      ],
+      "fondo": "",
+      "tarjetas": [
+        "/img/stock/perfume-rosa.webp",
+        "/img/stock/velas-limones.webp",
+        "/img/stock/pastel-claro.webp",
+        "/img/stock/tenis-rosas.webp",
+        "/img/stock/cafe-amarillo.webp"
+      ]
+    },
+    "presentacion": {
+      "activa": false,
+      "titulo": "Creatividad con intención. *Diseño con propósito.*",
+      "texto": "COCOW ayuda a emprendedores, pequeños negocios y marcas a comunicar mejor lo que valen. No nos quedamos en lo bonito: cada pieza que hacemos tiene un trabajo comercial, que alguien entienda tu oferta, confíe en ti y te escriba.",
+      "textoSecundario": "Diseñamos, construimos y revisamos con la misma pregunta: ¿esto le facilita a tu cliente comprarte?",
+      "imagenes": [
+        "/img/stock/moda-abrigo.webp",
+        "/img/stock/hamburguesas-torre.webp",
+        "/img/stock/laptop-roja.webp",
+        "/img/stock/velas-limones.webp",
+        "/img/stock/reloj-roca.webp",
+        "/img/stock/cupcake-bengala.webp"
+      ]
+    },
+    "servicios": {
+      "activa": true,
+      "titulo": "Lo que hacemos por tu *negocio.*",
+      "texto": "Cinco servicios que puedes pedir por separado o combinar. Empezamos por lo que más le urge a tu negocio."
+    },
+    "trabajo": {
+      "activa": true,
+      "titulo": "Así se ve una idea cuando *toma forma.*",
+      "texto": "Piezas de demostración hechas por COCOW. Toca una para verla completa.",
+      "filtros": [
+        "Flyers",
+        "Promociones",
+        "Landing pages",
+        "Catálogos",
+        "Tiendas",
+        "Campañas"
+      ]
+    },
+    "recorrido": {
+      "activa": true,
+      "titulo": "Del post al *pedido.*",
+      "texto": "De ver tu producto a pedirlo por WhatsApp, sin dar vueltas.",
+      "cta": "Quiero ese recorrido para mi negocio",
+      "negocioEjemplo": "Pastelería Ejemplo",
+      "pasos": [
+        {
+          "titulo": "Te descubre",
+          "texto": "Alguien encuentra tu negocio en redes o porque se lo recomendaron."
+        },
+        {
+          "titulo": "Ve tu publicación",
+          "texto": "Una foto o anuncio le gusta, y el texto le dice exactamente qué hacer después."
+        },
+        {
+          "titulo": "Entra a tu catálogo",
+          "texto": "Un enlace lo lleva a tu catálogo o página, ordenado y fácil de ver en el celular."
+        },
+        {
+          "titulo": "Consulta productos y precios",
+          "texto": "Ve opciones, tamaños y precios sin tener que preguntar por mensaje."
+        },
+        {
+          "titulo": "Pide o cotiza",
+          "texto": "Un botón arma el mensaje con lo que eligió y lo manda a tu WhatsApp."
+        }
+      ]
+    },
+    "guia": {
+      "activa": false,
+      "etiqueta": "Próximamente · Gratis",
+      "titulo": "Crea tus flyers *con IA.*",
+      "texto": "Una guía gratis, paso a paso, para que hagas publicaciones como estas desde tu celular. Apúntate y te avisamos por WhatsApp cuando salga.",
+      "temas": [
+        "Elegir la foto correcta",
+        "Escribir el texto que vende",
+        "Diseñar con IA sin pagar de más",
+        "Publicar y recibir pedidos"
+      ],
+      "boton": "Avísame cuando salga",
+      "mensaje": "Hola COCOW, quiero la guía gratis para crear flyers con IA. Avísame cuando salga.",
+      "antes": "/img/stock/hamburguesa-flotante.webp",
+      "despues": "/img/piezas/collage-burger.webp"
+    },
+    "metodo": {
+      "activa": false,
+      "titulo": "Cómo trabajamos *contigo.*",
+      "texto": "Un proceso corto y claro. Sabes qué sigue en cada momento.",
+      "pasos": [
+        {
+          "titulo": "Conocemos tu negocio",
+          "texto": "Platicamos de lo que vendes, a quién y cómo te contactan hoy."
+        },
+        {
+          "titulo": "Identificamos oportunidades",
+          "texto": "Revisamos tus publicaciones, perfil y proceso de pedido para ver qué mejorar primero."
+        },
+        {
+          "titulo": "Diseñamos una propuesta",
+          "texto": "Te mostramos la idea, el alcance y el precio antes de producir."
+        },
+        {
+          "titulo": "Desarrollamos la solución",
+          "texto": "Diseñamos y construimos, con revisiones contigo en el camino."
+        },
+        {
+          "titulo": "Revisamos y optimizamos",
+          "texto": "Probamos en celular y computadora, ajustamos y te explicamos cómo usarlo."
+        }
+      ]
+    },
+    "beneficios": {
+      "activa": false,
+      "titulo": "Lo que cambia cuando tu comunicación *trabaja.*",
+      "items": [
+        {
+          "titulo": "Mejor presentación comercial",
+          "texto": "Tus productos se ven como lo que valen.",
+          "icono": "estrella"
+        },
+        {
+          "titulo": "Más claridad para tus clientes",
+          "texto": "Entienden qué vendes, cuánto cuesta y cómo pedir.",
+          "icono": "ojo"
+        },
+        {
+          "titulo": "Experiencias digitales ordenadas",
+          "texto": "Catálogos y páginas que se recorren sin perderse.",
+          "icono": "capas"
+        },
+        {
+          "titulo": "Comunicación visual profesional",
+          "texto": "Una línea visual coherente en cada pieza.",
+          "icono": "pincel"
+        },
+        {
+          "titulo": "Consultas más fáciles",
+          "texto": "Botones y mensajes listos que ahorran ida y vuelta.",
+          "icono": "mensaje"
+        },
+        {
+          "titulo": "Oportunidades a la vista",
+          "texto": "Detectamos lo que frena a tus clientes antes de pedir.",
+          "icono": "lupa"
+        }
+      ]
+    },
+    "caracteristicas": {
+      "activa": false,
+      "titulo": "Así cuidamos cada *proyecto.*",
+      "imagen": "/img/stock/disenador-tableta.webp",
+      "items": [
+        "Diseñado primero para el celular",
+        "Botones directos a WhatsApp e Instagram",
+        "Textos claros, sin relleno",
+        "Imágenes optimizadas para cargar rápido",
+        "Revisamos la propuesta contigo antes de producir",
+        "Nada inventado: ni reseñas ni cifras falsas",
+        "Buen contraste y navegación con teclado",
+        "Te explicamos cada decisión"
+      ]
+    },
+    "testimonios": {
+      "activa": true,
+      "titulo": "Lo que dicen quienes ya trabajaron con *nosotros.*"
+    },
+    "preguntas": {
+      "activa": false,
+      "titulo": "Preguntas *frecuentes.*",
+      "texto": "Si tu duda no está aquí, escríbenos."
+    },
+    "cta": {
+      "activa": true,
+      "titulo": "Tu próxima gran idea puede empezar *aquí.*",
+      "texto": "Cuéntanos qué necesitas. Nosotros te ayudamos a convertirlo en una solución creativa.",
+      "boton": "Iniciar mi proyecto",
+      "placeholder": "Ej.: quiero un catálogo para mi tienda de ropa",
+      "fondo": ""
+    }
+  },
+  "servicios": [
+    {
+      "id": "web",
+      "activo": true,
+      "nombre": "Diseño y desarrollo web",
+      "descripcion": "Experiencias digitales que presentan tus productos, facilitan las consultas y abren oportunidades de venta.",
+      "beneficio": "Tus clientes ven lo que vendes, preguntan con un toque y llegan a tu WhatsApp con el pedido claro.",
+      "incluye": [
+        "Landing pages",
+        "Páginas comerciales",
+        "Catálogos digitales",
+        "Páginas de producto",
+        "Sistemas de cotización",
+        "Sitios informativos"
+      ],
+      "imagen": "/img/stock/escritorio-claro.webp",
+      "boton": "Pedir información"
+    },
+    {
+      "id": "publicidad",
+      "activo": true,
+      "nombre": "Diseño publicitario y creativo",
+      "descripcion": "Piezas con una idea clara y un siguiente paso para quien las ve.",
+      "beneficio": "Tu promoción se entiende en un vistazo y le dice al cliente qué hacer.",
+      "incluye": [
+        "Flyers publicitarios",
+        "Promociones",
+        "Publicaciones para Instagram",
+        "Creatividades para campañas",
+        "Anuncios digitales",
+        "Conceptos visuales de marca"
+      ],
+      "imagen": "/img/stock/hamburguesa-flotante.webp",
+      "boton": "Pedir información"
+    },
+    {
+      "id": "analisis",
+      "activo": true,
+      "nombre": "Análisis y diagnóstico comercial",
+      "descripcion": "Revisamos lo que un cliente ve de tu negocio y dónde se atora antes de comprarte.",
+      "beneficio": "Recibes observaciones concretas y propuestas de mejora basadas en la información disponible.",
+      "incluye": [
+        "Presentación de productos",
+        "Comunicación de precios",
+        "Experiencia de compra",
+        "Presencia digital",
+        "Contenido y publicaciones",
+        "Fricciones al consultar o pedir"
+      ],
+      "imagen": "/img/stock/graficas-papel.webp",
+      "boton": "Pedir un diagnóstico"
+    },
+    {
+      "id": "presencia",
+      "activo": true,
+      "nombre": "Optimización de presencia digital",
+      "descripcion": "Ordenamos tus perfiles y catálogos para que expliquen rápido qué vendes y cómo pedirlo.",
+      "beneficio": "Un perfil que responde las preguntas de siempre antes de que te las hagan.",
+      "incluye": [
+        "Perfiles comerciales",
+        "Organización de catálogos",
+        "Recomendaciones de contenido",
+        "Comunicación comercial",
+        "Experiencia del cliente"
+      ],
+      "imagen": "/img/stock/celular-feed.webp",
+      "boton": "Pedir información"
+    },
+    {
+      "id": "estrategia",
+      "activo": true,
+      "nombre": "Estrategia y comunicación digital",
+      "descripcion": "Ideas y planes que tu negocio puede ejecutar con lo que ya tiene.",
+      "beneficio": "Sabes qué comunicar, a quién y en qué orden.",
+      "incluye": [
+        "Conceptos de campañas",
+        "Propuestas comerciales",
+        "Estrategias de comunicación",
+        "Ideas para captar clientes",
+        "Presentación de marca"
+      ],
+      "imagen": "/img/stock/notas-adhesivas.webp",
+      "boton": "Pedir información"
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "f1",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer para velas artesanales",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer vertical de estilo elegante: letras espaciadas, línea fina y el producto al centro con luz cálida. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/flyer-velas.webp",
+      "galeria": []
+    },
+    {
+      "id": "f7",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer collage para hamburguesería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer estilo revista: el producto recortado como sticker, papel arrugado, columnas de periódico y tipografía enorme. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/collage-burger.webp",
+      "galeria": []
+    },
+    {
+      "id": "f2",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer para hamburguesería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer de color plano con titular grande y los ingredientes flotando. Pensado para historias y para imprimir. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/flyer-burger.webp",
+      "galeria": []
+    },
+    {
+      "id": "f8",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer collage para cafetería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer estilo revista con la taza recortada como sticker y la ficha del producto a un lado. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/collage-cafe.webp",
+      "galeria": []
+    },
+    {
+      "id": "f3",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer para pastelería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer claro y limpio para pasteles por encargo, con invitación directa a pedir. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/flyer-pastel.webp",
+      "galeria": []
+    },
+    {
+      "id": "f9",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer collage oscuro para hamburguesería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Versión oscura del estilo revista: hamburguesa doble recortada como sticker sobre papel carbón. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/collage-doble.webp",
+      "galeria": []
+    },
+    {
+      "id": "f4",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer de promoción nocturna",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer oscuro de alto contraste para una hamburguesa doble, con la llamada a la acción en naranja. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/flyer-doble.webp",
+      "galeria": []
+    },
+    {
+      "id": "f10",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer collage para pastelería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Estilo revista en morado de marca: pastel de fresa recortado, ficha del producto y texto enorme. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/collage-pastel.webp",
+      "galeria": []
+    },
+    {
+      "id": "f5",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer para pizzería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer de ambiente: el vapor y el queso cuentan la historia, el texto acompaña sin estorbar. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/flyer-pizza.webp",
+      "galeria": []
+    },
+    {
+      "id": "f6",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Flyer para cafetería",
+      "categoria": "Flyers",
+      "formato": "imagen",
+      "titularDiseno": "",
+      "descripcion": "Flyer gráfico con tipografía protagonista y un solo producto sobre color de marca. Negocio ficticio; foto stock de Unsplash.",
+      "portada": "/img/piezas/flyer-cafe.webp",
+      "galeria": []
+    },
+    {
+      "id": "p1",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Flyer para hamburguesería",
+      "categoria": "Flyers",
+      "formato": "flyer",
+      "titularDiseno": "Doble queso, doble *antojo*",
+      "descripcion": "Flyer vertical para una promoción de fin de semana, pensado para Instagram y para imprimir.",
+      "portada": "/img/stock/hamburguesa.webp",
+      "galeria": [
+        "/img/stock/parrilla-fuego.webp"
+      ]
+    },
+    {
+      "id": "p2",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Landing para relojería",
+      "categoria": "Landing pages",
+      "formato": "landing",
+      "titularDiseno": "Tiempo hecho a *mano*",
+      "descripcion": "Página de una sección con la pieza principal, detalles y un botón para apartar por WhatsApp.",
+      "portada": "/img/stock/reloj-roca-oscura.webp",
+      "galeria": [
+        "/img/stock/reloj-roca.webp"
+      ]
+    },
+    {
+      "id": "p3",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Catálogo de tenis",
+      "categoria": "Catálogos",
+      "formato": "catalogo",
+      "titularDiseno": "Nueva *temporada*",
+      "descripcion": "Catálogo para celular con tallas, colores y un botón «Lo quiero» que arma el pedido.",
+      "portada": "/img/stock/tenis-oscuro.webp",
+      "galeria": [
+        "/img/stock/tenis-luz.webp"
+      ]
+    },
+    {
+      "id": "p4",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Campaña de perfume",
+      "categoria": "Campañas",
+      "formato": "editorial",
+      "titularDiseno": "Huele a *verano*",
+      "descripcion": "Concepto visual de campaña: una imagen principal y piezas derivadas para historias y anuncios.",
+      "portada": "/img/stock/perfume-agua.webp",
+      "galeria": [
+        "/img/stock/perfume-fondo-negro.webp"
+      ]
+    },
+    {
+      "id": "p5",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Promoción de cafetería",
+      "categoria": "Promociones",
+      "formato": "flyer",
+      "titularDiseno": "Tu café, recién *tostado*",
+      "descripcion": "Publicación promocional con un mensaje corto y un llamado claro a visitar o pedir.",
+      "portada": "/img/stock/cafe-granos.webp",
+      "galeria": [
+        "/img/stock/cafe-capuchino.webp"
+      ]
+    },
+    {
+      "id": "p6",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Catálogo de boutique",
+      "categoria": "Catálogos",
+      "formato": "catalogo",
+      "titularDiseno": "Colección *noche*",
+      "descripcion": "Catálogo por categorías con colores disponibles y pedido directo por WhatsApp.",
+      "portada": "/img/stock/moda-abrigo.webp",
+      "galeria": [
+        "/img/stock/moda-vestido.webp",
+        "/img/stock/moda-sombrero.webp"
+      ]
+    },
+    {
+      "id": "p7",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Diseño de tienda: boutique",
+      "categoria": "Tiendas",
+      "formato": "tienda",
+      "titularDiseno": "Ven a *probártelo*",
+      "descripcion": "Propuesta de señalética e imagen para el interior de una tienda de ropa.",
+      "portada": "/img/stock/boutique-interior.webp",
+      "galeria": []
+    },
+    {
+      "id": "p8",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Anuncio para pizzería",
+      "categoria": "Promociones",
+      "formato": "flyer",
+      "titularDiseno": "Recién salida del *horno*",
+      "descripcion": "Anuncio digital con producto protagonista y botón de pedido.",
+      "portada": "/img/stock/pizza-queso.webp",
+      "galeria": [
+        "/img/stock/horno-fuego.webp"
+      ]
+    },
+    {
+      "id": "p9",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Campaña para pastelería",
+      "categoria": "Campañas",
+      "formato": "editorial",
+      "titularDiseno": "Fresas de *temporada*",
+      "descripcion": "Concepto de campaña de temporada con fotografía de producto y piezas para redes.",
+      "portada": "/img/stock/pastel-fresas.webp",
+      "galeria": [
+        "/img/stock/cupcake-bengala.webp"
+      ]
+    },
+    {
+      "id": "p10",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Vitrina nocturna",
+      "categoria": "Tiendas",
+      "formato": "tienda",
+      "titularDiseno": "Siempre a la *vista*",
+      "descripcion": "Concepto de vitrina e iluminación para una tienda que también vende de noche.",
+      "portada": "/img/stock/tienda-noche.webp",
+      "galeria": []
+    },
+    {
+      "id": "p11",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Landing para estudio de velas",
+      "categoria": "Landing pages",
+      "formato": "landing",
+      "titularDiseno": "Luz para *quedarse*",
+      "descripcion": "Página de producto con aromas, tamaños y pedido directo.",
+      "portada": "/img/stock/vela-cuenco.webp",
+      "galeria": [
+        "/img/stock/vela-oscuridad.webp"
+      ]
+    },
+    {
+      "id": "p12",
+      "publicado": true,
+      "tipo": "concepto",
+      "nombre": "Campaña de moda",
+      "categoria": "Campañas",
+      "formato": "editorial",
+      "titularDiseno": "El negro es *temporada*",
+      "descripcion": "Dirección visual para una colección: portada, carrusel y anuncios.",
+      "portada": "/img/stock/moda-sombrero.webp",
+      "galeria": [
+        "/img/stock/moda-vestido.webp"
+      ]
+    },
+    {
+      "id": "p13",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Promo de cumpleaños",
+      "categoria": "Flyers",
+      "formato": "flyer",
+      "titularDiseno": "Pide tu caja de *cumpleaños*",
+      "descripcion": "Flyer para una repostería con el paso a paso para encargar.",
+      "portada": "/img/stock/cupcake-bengala.webp",
+      "galeria": []
+    },
+    {
+      "id": "p14",
+      "publicado": false,
+      "tipo": "concepto",
+      "nombre": "Campaña para parrilla",
+      "categoria": "Campañas",
+      "formato": "editorial",
+      "titularDiseno": "Al *carbón*",
+      "descripcion": "Concepto de campaña con fotografía de fuego y producto para anuncios digitales.",
+      "portada": "/img/stock/parrilla-fuego.webp",
+      "galeria": [
+        "/img/stock/hamburguesa.webp"
+      ]
+    }
+  ],
+  "testimonios": [],
+  "preguntas": [
+    {
+      "pregunta": "¿Qué tipo de negocios pueden trabajar con COCOW?",
+      "respuesta": "Emprendedores, comercios, restaurantes, cafeterías, tiendas de ropa, servicios locales y marcas que quieren comunicar mejor lo que venden. Nuestro enfoque inicial es Tuxtepec y la región."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta diseñar una página web?",
+      "respuesta": "Depende de lo que necesites: no cuesta lo mismo una página de una sección que un catálogo con cotizador. Antes de empezar te enviamos una propuesta con el alcance y el precio, para que decidas con claridad."
+    },
+    {
+      "pregunta": "¿Pueden diseñar un catálogo digital?",
+      "respuesta": "Sí. Un catálogo que se ve bien en el celular, con tus productos, sus opciones y un botón que manda el pedido a tu WhatsApp. No incluye pagos en línea."
+    },
+    {
+      "pregunta": "¿Puedo solicitar solamente un flyer?",
+      "respuesta": "Sí. Puedes pedir una pieza suelta (un flyer, una promoción o una publicación) sin contratar un paquete."
+    },
+    {
+      "pregunta": "¿Cómo funciona el análisis comercial?",
+      "respuesta": "Revisamos lo que un cliente ve de tu negocio: tus publicaciones, tu perfil, cómo muestras productos y precios y qué pasos sigue para pedirte. Con eso te entregamos observaciones y propuestas de mejora. Trabajamos con la información disponible y no prometemos resultados garantizados."
+    },
+    {
+      "pregunta": "¿Cuánto tiempo tarda un proyecto?",
+      "respuesta": "Depende del alcance y de qué tan rápido tengamos tu información (fotos, textos y precios). En la propuesta te damos una fecha estimada para cada entrega."
+    },
+    {
+      "pregunta": "¿Cómo puedo solicitar una cotización?",
+      "respuesta": "Escríbenos por WhatsApp o Instagram con lo que necesitas y, si puedes, ejemplos de tu negocio. Te respondemos con preguntas o con una propuesta."
+    }
+  ],
+  "legal": {
+    "avisoPrivacidad": "Aviso de privacidad pendiente. COCOW Creative Studio está preparando su aviso de privacidad. Esta página no recopila datos personales: los botones de contacto abren WhatsApp, Instagram o tu correo, y lo que escribes en el campo de contacto solo se usa para armar ese mensaje en tu dispositivo.",
+    "derechos": "Todos los derechos reservados."
+  },
+  "creditos": "Fotografías provisionales de Unsplash (Licencia Unsplash)."
+}

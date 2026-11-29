@@ -1,0 +1,70 @@
+---
+// Panel de edición. No está enlazado desde la landing y no se indexa.
+// IMPORTANTE: no tiene autenticación. Solo edita el localStorage del navegador donde se abre,
+// así que no puede cambiar lo que ven otras personas. Ver docs/ADMIN.md.
+import fs from "node:fs";
+import path from "node:path";
+import "../../styles/fuentes.css";
+import "../../styles/admin.css";
+
+const dir = path.join(process.cwd(), "public", "img", "stock");
+const biblioteca = fs.existsSync(dir)
+  ? fs.readdirSync(dir).filter((f) => /\.(webp|jpe?g|png|avif)$/i.test(f)).map((f) => `/img/stock/${f}`)
+  : [];
+---
+
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Panel · COCOW</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div class="panel" data-biblioteca={JSON.stringify(biblioteca)}>
+      <header class="barra-sup">
+        <div class="barra-sup__marca"><strong>COCOW</strong><span>Panel de contenido</span></div>
+        <p class="estado" data-estado role="status" aria-live="polite">Cargando…</p>
+        <div class="barra-sup__acciones">
+          <a class="btn btn--fantasma" href="/" target="_blank" rel="noopener">Ver sitio</a>
+          <button class="btn btn--fantasma" type="button" data-accion="alternar-vista" aria-pressed="true">Vista previa</button>
+          <div class="menu-mas">
+            <button class="btn btn--fantasma" type="button" aria-expanded="false" aria-controls="menu-datos" data-accion="menu-datos">Datos</button>
+            <div class="menu-mas__lista" id="menu-datos" hidden>
+              <button type="button" data-accion="exportar">Exportar JSON</button>
+              <button type="button" data-accion="importar">Importar JSON…</button>
+              <button type="button" data-accion="restaurar" class="peligro">Restaurar contenido original…</button>
+            </div>
+          </div>
+          <button class="btn btn--primario" type="button" data-accion="publicar">Publicar en este navegador</button>
+        </div>
+      </header>
+
+      <div class="aviso-auth" role="note">
+        <p><strong>Sin inicio de sesión.</strong> Este panel no tiene autenticación real: cualquiera que abra esta dirección puede usarlo, pero solo cambia <em>su propio navegador</em>. Para que todos vean tus cambios: <b>Datos → Exportar JSON</b>, reemplaza <code>src/data/contenido.json</code> y vuelve a compilar el sitio.</p>
+      </div>
+
+      <div class="cuerpo">
+        <nav class="pestanas" aria-label="Secciones del panel" data-pestanas></nav>
+        <main class="editor" data-editor tabindex="-1"></main>
+        <section class="vista" data-vista aria-label="Vista previa">
+          <div class="vista__barra">
+            <span>Vista previa (borrador)</span>
+            <div class="segmentado" role="group" aria-label="Tamaño de la vista previa">
+              <button type="button" data-ancho="100%" aria-pressed="true">Escritorio</button>
+              <button type="button" data-ancho="390px" aria-pressed="false">Celular</button>
+            </div>
+          </div>
+          <div class="vista__marco"><iframe title="Vista previa del sitio" src="/?preview" data-iframe></iframe></div>
+        </section>
+      </div>
+      <input type="file" accept="application/json,.json" hidden data-archivo-json />
+      <input type="file" accept="image/*" hidden data-archivo-imagen />
+    </div>
+    <script>
+      import "../../scripts/admin.ts";
+    </script>
+  </body>
+</html>
